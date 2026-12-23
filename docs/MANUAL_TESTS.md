@@ -21,7 +21,7 @@ Do not infer successful fixes from a port being visible.
 | Narrow window, Japanese fonts, keyboard-only operation | Readable text, scrollbars, logical tab order | Not verified |
 
 The automated shell's native Tk initialization aborts before a Python exception;
-normal Terminal works on this Mac. All 80 tests, including ten GUI tests, passed there.
+normal Terminal works on this Mac. All 85 tests in the revised app passed there.
 Use `python3 -m tkinter` from a normal desktop terminal first. Do not change OS
 security settings to work around this checklist. Required GUI CI uses Xvfb on Linux;
 that is not a substitute for a macOS visual or physical-device check.

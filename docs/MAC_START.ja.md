@@ -37,7 +37,7 @@ python3 -m venv .venv
 ```
 
 `pip install .`の末尾の`.`は「いまのフォルダのソースから導入する」という意味です。
-PyPIの同名パッケージを指定する`pip install mcutriage`とは異なります。現段階ではこの名前での公開・予約をしていません。
+v0.1.0のソースとwheelは[GitHub Releases](https://github.com/TAMAKON420/mcutriage/releases/tag/v0.1.0)から取得できます。
 アプリの依存はpyserialです。開発ツールは通常起動に不要です。
 
 ## 4. 起動する
@@ -80,7 +80,7 @@ Bluetoothなどのポートがある場合は、マイコン未接続でも一�
 
 今回、自動実行シェルでは最小の`tkinter.Tk()`もSIGABRT（終了コード-6）になりました。
 別のPython 3.12でもAppleの画面関連サービスへの接続エラーがありました。
-前回候補では、同じMacの通常ターミナルでTk画面・MCUTriage・全80テスト（GUI10件を含む）が動きました。今回候補のGUIは[再レビュー記録](REVIEW_UPDATE.ja.md)に記載のとおり未確認です。
+改訂版では、同じMacの通常ターミナルでアプリを起動し、GUIテストを含む85件が成功しました。[再レビュー記録](REVIEW_UPDATE.ja.md)
 実行経路による差は確認できていますが、どのOS制限が直接原因かまでは特定していません。
 アプリの診断ロジックの不具合が原因だとは判断していません。
 

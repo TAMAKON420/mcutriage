@@ -6,15 +6,15 @@ This is a plan, not a list of verified capabilities or delivery dates.
 
 - [x] Preserve the initial candidate's hardware checks, keyboard checks and screenshots.
 - [x] Expand diagnosis coverage, simplify setup and minimize report data in the revised candidate.
-- [ ] Verify the revised GUI in a normal macOS Terminal, including smaller windows and saving.
-- [ ] Validate CI in an explicitly authorized private repository before any public release.
-- [ ] Finalize reporting routes and account identity, validate private release assets, then obtain separate publication approval.
+- [x] Verify the revised GUI launch and tests in a normal macOS Terminal.
+- [x] Verify the private GitHub Actions run and download the draft release assets for checksum comparison.
+- [x] Document the [security reporting route](../SECURITY.md) and [release checks](FIRST_PUBLICATION.ja.md).
 
 ## Next quality iteration
 
 - Add targeted synthetic logs from primary-source documentation and regressions
   for false positives; keep unknown outcomes explicit.
-- Test other macOS/Python/Tk combinations, VoiceOver, small screens and hubs.
+- Test other macOS/Python/Tk combinations, VoiceOver, small windows, the native save dialog and hubs.
 - Extend manually verified Arduino/ESP32/M5Stack coverage without inferring exact
   board models from a shared USB chip.
 

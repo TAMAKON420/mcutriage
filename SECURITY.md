@@ -21,27 +21,18 @@ source is intended to receive fixes; this is not a promise of a response deadlin
 
 ## Reporting
 
-This repository has not been uploaded yet. No private security-reporting channel
-has been enabled or tested, and no contact email is invented in this policy.
+Use GitHub's [private vulnerability form](https://github.com/TAMAKON420/mcutriage/security/advisories/new)
+or select **Security → Report a vulnerability**. Sign in to GitHub to submit a
+report. Include the MCUTriage version, OS/Python/Tk versions, a sanitized summary
+and steps to reproduce with synthetic data. Keep vulnerability details, raw logs,
+local paths, serial numbers and credentials out of public issues.
 
-During the initial private-repository phase, use a maintainer-approved private
-channel or a repository discussion visible only to the intended collaborators.
-Do not assume that an ordinary issue is confidential or that account settings
-have already been configured.
-
-Before general publication, the maintainer must enable and verify GitHub private
-vulnerability reporting, or explicitly configure another private reporting route.
-When enabled, use **Security → Report a vulnerability**, not a public issue, for
-sensitive details. GitHub documents this as a feature of public repositories:
-[reporting guidance](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately).
-
-If no private route is available, ask for a reporting channel without including
-exploit details, real logs, local paths, serial numbers or secrets. Supply only
-the version, OS/Python/Tk versions, a sanitized summary and a synthetic reproducer.
+脆弱性はGitHubの[非公開報告フォーム](https://github.com/TAMAKON420/mcutriage/security/advisories/new)からお知らせください。
+アプリのバージョン、OS・Python・Tkのバージョン、個人情報を除いた概要、架空データでの再現手順を添えてください。
 
 ## Release hygiene
 
 Review source, screenshots, archive metadata and Git commit identity before any
 upload. Normalize sdist ownership using the documented script. Do not include
 virtual environments, raw diagnostic logs, private Git configuration or device IDs.
-See [publication steps](docs/FIRST_PUBLICATION.ja.md) for the approval boundaries.
+See the [release checklist](docs/FIRST_PUBLICATION.ja.md) for the distribution checks.

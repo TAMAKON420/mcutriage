@@ -2,7 +2,7 @@
 
 # MCUTriage
 
-[日本語](README.ja.md) · MIT · Python 3.11+ · macOS first · v0.1.0 (not published)
+[日本語](README.ja.md) · MIT · Python 3.11+ · macOS first · [v0.1.0](https://github.com/TAMAKON420/mcutriage/releases/tag/v0.1.0)
 
 Offline troubleshooting for people starting with Arduino, ESP32 and M5Stack.
 Compare serial ports, local Arduino environment traces and a pasted error log,
@@ -11,13 +11,12 @@ then read Japanese/English explanations and concrete next checks.
 
 ![Real English GUI running on macOS](assets/screenshots/gui-en.png)
 
-This screenshot shows the preserved candidate running on macOS. The revised candidate moves the log input above the results. The error text is a synthetic example, not a
-measurement of an occupied port. Device identifiers and personal paths were not
-shown; image metadata was removed without changing decoded pixels.
+The screenshot shows an earlier development build on macOS with a synthetic
+error example. In v0.1.0, the log input appears above the results.
 
 ## Install and launch on macOS
 
-1. Extract the source ZIP.
+1. Download `mcutriage-0.1.0-source.zip` from the [v0.1.0 release](https://github.com/TAMAKON420/mcutriage/releases/tag/v0.1.0) and extract it.
 2. Open the normal macOS Terminal. Type `cd ` (including the trailing space),
    drag the `MCUTriage` folder containing this README and `pyproject.toml` from
    Finder into Terminal, then press Return.
@@ -62,8 +61,8 @@ on the planned Windows/Linux UI.
   Python 3.14.4 and Tcl/Tk 9.0.
 - StickS3 / M5StickS3 is the hardware test device. Other Arduino, ESP32 and M5Stack
   models are not hardware-verified.
-- Cross-platform logic CI is configured, but remote jobs and Windows/Linux hardware
-  are not verified. Their IDE/core collectors are not implemented.
+- [GitHub Actions](https://github.com/TAMAKON420/mcutriage/actions) runs logic tests on macOS, Windows and Linux, plus GUI tests on Linux using a virtual display.
+  Windows/Linux hardware remains unverified and IDE/core collection is not implemented on those platforms.
 - The app never opens ports, reads/writes serial data, changes DTR/RTS, resets or
   flashes boards, installs drivers, kills processes or changes system/IDE settings.
 - A visible port does not prove working communication, upload success or freedom
@@ -102,7 +101,6 @@ wheelhouse` on an online machine, copy it, then use `python -m pip install --no-
 [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) ·
 [Roadmap](docs/ROADMAP.md) · [License](LICENSE)
 
-No repository upload, public release or PyPI publication has occurred. The
-[publication guide](docs/FIRST_PUBLICATION.ja.md) starts with a private repository
-and requires explicit authorization before any upload or public transition.
+Download the source ZIP, wheel, source tarball and `SHA256SUMS` from
+[GitHub Releases](https://github.com/TAMAKON420/mcutriage/releases). Distribution for v0.1.0 is through GitHub Releases.
 This independent project is not affiliated with Arduino, Espressif or M5Stack.

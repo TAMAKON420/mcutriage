@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — release candidate, not published
+## 0.1.0 — initial release
 
 ### Review update
 
@@ -33,5 +33,7 @@
 - The preserved candidate passed 80 tests in normal macOS Terminal, a fresh-environment launch,
   three controlled StickS3 connect/disconnect cycles, and an advisory-lock busy case.
 
-Remote CI, public release, PyPI publication, other hardware/OS combinations,
-forced-exclusive behavior and fix effectiveness are not verified.
+The prepublication [GitHub Actions run](https://github.com/TAMAKON420/mcutriage/actions/runs/51243198539)
+passed all 14 jobs. The revised app passed 85 tests in a normal macOS Terminal.
+Other hardware/OS combinations, forced-exclusive behavior and fix effectiveness
+remain unverified. Distributions are provided through GitHub Releases.
