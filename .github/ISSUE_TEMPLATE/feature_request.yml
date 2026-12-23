@@ -1,0 +1,20 @@
+name: Feature request / 機能提案
+description: Explain a beginner's problem and the behavior that would help.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / 困っていること
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior / 提案する動作
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources, alternatives and verification limits / 資料・代案・未検証の点

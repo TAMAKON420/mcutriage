@@ -1,0 +1,45 @@
+name: Bug report / 不具合報告
+description: Report unexpected behavior using a reviewed, anonymized description.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove personal information and secrets before posting. Do not attach raw logs.
+        投稿前に個人情報・秘密情報を削除してください。生ログの添付は避けてください。
+  - type: input
+    id: environment
+    attributes:
+      label: OS / Python / Tk / MCUTriage version
+      placeholder: "macOS ..., Python ..., Tk ..., MCUTriage ..."
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Board model / 基板型番 (unknown is okay)
+      description: Do not include USB serial numbers.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 再現手順
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior / 期待結果と実際の結果
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Reviewed report or synthetic example / 確認済みレポートか架空の再現例
+      description: Review the report, including text you added, before posting.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / 個人情報
+      options:
+        - label: I reviewed and removed personal information and secrets / 個人情報と秘密情報を確認・削除しました
+          required: true
